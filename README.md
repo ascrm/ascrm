@@ -35,5 +35,5 @@
 <br />
 
 <div>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ascrm&theme=tokyo-night&bg_color=00000000&color=9aa5ce&line=7aa2f7&point=bb9af7&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ascrm&theme=tokyo-night&bg_color=00000000&color=9aa5ce&line=7aa2f7&point=bb9af7&area=true&hide_border=true" width="100%" />
 </div>
