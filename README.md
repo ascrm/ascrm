@@ -17,19 +17,6 @@
 - **Data & Spatial Systems** — Working with relational, vector, and geospatial engines (**PostgreSQL**, **PostGIS**, **GDAL**)
 - **Product & Interface** — Crafting minimalist web and mobile apps with **Next.js**, **TypeScript**, and **React Native**
 
----
-
-### Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Backend** | `Java 21` · `Spring Boot 3` · `Spring Security` · `Sa-Token` · `MyBatis-Plus` |
-| **AI & Retrieval** | `Spring AI` · `Qdrant` · `Hybrid RAG` · `SSE Streaming` |
-| **Data & Infra** | `PostgreSQL` · `PostGIS` · `Redis` · `Caffeine` · `MinIO` · `Docker` |
-| **Frontend & App** | `Next.js` · `TypeScript` · `Tailwind CSS` · `shadcn/ui` · `React Native (Expo)` |
-
----
-
 ### Featured Work
 
 - **[enterprise-ai-agent](https://github.com/ascrm)** — Business-closed-loop customer service agent powered by Spring AI, Qdrant hybrid retrieval, and rule-based human handoff guardrails.
